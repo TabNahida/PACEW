@@ -1,0 +1,14 @@
+/build/
+/.xmake/
+/.cache/
+/.idea/
+/.vscode/
+.DS_Store
+compile_commands.json
+/.codex/
+/.claude/
+plans/
+plan/
+[Pp][Ll][Aa][Nn]*.md
+*.plan.md
+/docs/plan.md
